@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather Dashboard</title>
+
+<style>
+  body {
+    margin: 0;
+    padding: 40px;
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    display: flex;
+    justify-content: center;
+  }
+
+  .dashboard {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    width: 100%;
+    max-width: 900px;
+  }
+
+ 
+  .temp-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: 
+      transform 0.3s ease, 
+      box-shadow 0.3s ease,
+      background 0.3s ease,
+      color 0.3s ease;
+  }
+
+  .temp-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 26px rgba(0,0,0,0.15);
+    background: linear-gradient(135deg, #ffae00, #ff4e3d);
+    color: white;
+  }
+
+  .temp-card h1 {
+    font-size: 64px;
+    margin: 0;
+    background: linear-gradient(90deg, #ff7b00, #f44336);
+    -webkit-background-clip: text;
+    color: transparent;
+    transition: color 0.3s ease;
+  }
+
+  .temp-card:hover h1 {
+    color: white;
+    -webkit-background-clip: unset;
+  }
+
+  .temp-card p {
+    margin-top: 12px;
+    font-size: 18px;
+    color: #444;
+  }
+
+  .temp-card:hover p {
+    color: #fff;
+  }
+
+ 
+  .metrics {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+
+  .card {
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.07);
+    text-align: center;
+    transition: 
+      transform 0.3s ease, 
+      box-shadow 0.3s ease,
+      background 0.35s ease,
+      color 0.35s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 24px rgba(0,0,0,0.12);
+    background: linear-gradient(135deg, #4f9cff, #2563eb);
+    color: white;
+  }
+
+  .card h3, .card p {
+    transition: color 0.3s ease;
+  }
+
+  .card:hover h3,
+  .card:hover p {
+    color: #fff;
+  }
+
+  .card p {
+    font-size: 24px;
+    color: #2563eb;
+    margin: 0;
+    font-weight: bold;
+  }
+
+</style>
+</head>
+<body>
+
+<div class="dashboard">
+
+  <div class="temp-card">
+    <h1>26°C</h1>
+    <p>Partly Cloudy • Monday, 3:00 PM</p>
+  </div>
+
+  <div class="metrics">
+    <div class="card">
+      <h3>Humidity</h3>
+      <p>58%</p>
+    </div>
+
+    <div class="card">
+      <h3>Wind Speed</h3>
+      <p>12 km/h</p>
+    </div>
+
+    <div class="card">
+      <h3>UV Index</h3>
+      <p>4 / 10</p>
+    </div>
+
+    <div class="card">
+      <h3>Forecast</h3>
+      <p>☀️ Sunny</p>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
+

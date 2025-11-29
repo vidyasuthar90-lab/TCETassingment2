@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog Post Page</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: "Georgia", serif;
+    background: #f9fafb;
+    color: #1f2937;
+    line-height: 1.7;
+  }
+
+ 
+  .blog-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 20px;
+  }
+
+  .hero-image {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 12px;
+  }
+
+  .main-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  @media (min-width: 900px) {
+    .main-content {
+      grid-template-columns: 2fr 1fr;
+      align-items: start;
+    }
+  }
+
+  article {
+    background: #fff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+  }
+
+  article h1 {
+    font-size: 2.4rem;
+    margin-bottom: 16px;
+    line-height: 1.2;
+    color: #111827;
+  }
+
+  article p {
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+  }
+
+ 
+  aside {
+    background: #fff;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+  }
+
+  aside h3 {
+    font-size: 1.3rem;
+    margin-bottom: 16px;
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 8px;
+  }
+
+  .related-post {
+    margin-bottom: 16px;
+  }
+
+  .related-post a {
+    text-decoration: none;
+    color: #2563eb;
+    font-weight: 600;
+  }
+
+  .related-post a:hover {
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+
+<div class="blog-container">
+  
+  
+  <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=60" alt="Ocean view" class="hero-image">
+
+  <div class="main-content">
+    
+    <article>
+      <h1>The Beauty of Minimalist Web Design</h1>
+      <p>Minimalism in web design has become increasingly popular in recent years. By reducing visual clutter and focusing on key elements, minimalist websites achieve better readability, faster load times, and a stronger user experience.</p>
+
+      <p>In today’s fast-paced digital world, visitors appreciate simplicity and clarity. A clean design not only communicates professionalism but also enhances usability, making it easier for users to find what they need without distractions.</p>
+
+      <p>In essence, minimalist web design is not about having less — it’s about ensuring every element serves a purpose.</p>
+
+      <p>From typography to color choices, minimalism requires thoughtful design decisions that create harmony, balance, and visual impact without overwhelming the viewer.</p>
+    </article>
+
+  
+    <aside>
+      <h3>Related Posts</h3>
+      <div class="related-post"><a href="#">How to Use White Space Effectively</a></div>
+      <div class="related-post"><a href="#">Top 5 Modern Typography Trends</a></div>
+      <div class="related-post"><a href="#">Designing for Accessibility</a></div>
+      <div class="related-post"><a href="#">Creating User-Friendly Layouts</a></div>
+    </aside>
+
+  </div>
+</div>
+
+</body>
+</html>

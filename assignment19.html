@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sidebar + Content Layout</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f6fa;
+  }
+
+  
+  .layout {
+    display: grid;
+    grid-template-areas:
+      "sidebar content";
+    grid-template-columns: 260px 1fr;
+    min-height: 100vh;
+  }
+
+  
+  .sidebar {
+    grid-area: sidebar;
+    background: #1e1f26;
+    color: white;
+    padding: 20px;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+  }
+
+  .sidebar h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+  }
+
+  .sidebar a {
+    display: block;
+    color: #d1d1d1;
+    text-decoration: none;
+    padding: 10px 0;
+    font-size: 16px;
+    transition: 0.2s;
+  }
+
+  .sidebar a:hover {
+    color: white;
+  }
+
+ 
+  .content {
+    grid-area: content;
+    padding: 30px;
+  }
+
+  .content h1 {
+    margin-top: 0;
+  }
+
+  
+  @media (max-width: 700px) {
+    .layout {
+      grid-template-areas:
+        "sidebar"
+        "content";
+      grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+      height: auto;
+      position: relative;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 20px;
+    }
+
+    .sidebar a {
+      display: inline-block;
+      padding: 0 10px;
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<div class="layout">
+
+  <div class="sidebar">
+    <h2>Menu</h2>
+    <a href="#">Dashboard</a>
+    <a href="#">Settings</a>
+    <a href="#">Profile</a>
+    <a href="#">Logout</a>
+  </div>
+
+ 
+  <div class="content">
+    <h1>Dashboard</h1>
+    <p>
+      This is the main content area.
+    </p>
+  </div>
+
+</div>
+
+</body>
+</html>
